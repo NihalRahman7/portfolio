@@ -42,7 +42,24 @@ body {
   color: #052f3a;
 }
 
-
 .nav-links a:hover {
   color: #0d6379;
+}
+
+/* Introduction */
+
+#introduction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.pfp {
+  display: block;
+  width: 250px;
+  height: 250px;
+  object-fit: cover; 
+  border-radius: 50%; 
+  margin-top: 16px;
 }
