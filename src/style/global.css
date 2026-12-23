@@ -99,6 +99,10 @@ body {
   margin: 40px auto;
 }
 
+#about p {
+  text-align: left;
+}
+
 /* Contact */
 
 #contact {
