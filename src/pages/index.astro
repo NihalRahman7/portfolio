@@ -1,5 +1,6 @@
 ---
 import Header from "../components/Header.astro";
+import "../style/global.css";
 ---
 
 <html lang="en">
@@ -16,7 +17,7 @@ import Header from "../components/Header.astro";
     <Header></Header>
     <h1>Index</h1>
 
-    <div id="introduction">
+    <div class="part" id="introduction">
       <p>Hello, I'm [Nihal Rahman] and I'm a Full-Stack Developer</p>
       <p>CS student in Montreal.</p>
       <svg
@@ -34,13 +35,13 @@ import Header from "../components/Header.astro";
       <img src="" alt="Profile picture">
     </div>
 
-    <div id="languages"></div>
+    <div class="part" id="languages"></div>
 
-    <div id="projects"></div>
+    <div class="part" id="projects"></div>
 
-    <div id="about"></div>
+    <div class="part" id="about"></div>
 
-    <div id="contact">
+    <div class="part" id="contact">
       <p>Here's my contact info</p>
       <div class="outside-links">
         <a href="https://github.com/NihalRahman7" target="_blank">
