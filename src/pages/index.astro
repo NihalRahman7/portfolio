@@ -45,7 +45,7 @@ import "../style/global.css";
     </div>
 
     <div class="part" id="languages">
-      <p id="lang">Technologies I've learned</p>
+      <h2 id="lang">Technologies I've learned</h2>
       <ul>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
@@ -71,10 +71,28 @@ import "../style/global.css";
 
     <div class="part" id="projects"></div>
 
-    <div class="part" id="about"></div>
+    <div class="part" id="about">
+      <h2>About me</h2>
+      <p>
+        I'm a computer science student in Montreal who enjoys building all kinds
+        of software, from web apps to mobile apps and games. I like working on
+        both the front end and the back end, and seeing a project go from an
+        empty repository to something people can use.
+      </p>
+      <p>
+        One of my recent team projects was a dealership management app built
+        with ASP.NET Core. I've also built a quiz app for Android in Kotlin and
+        3D games in Unity with C#.
+      </p>
+      <p>
+        Outside of class, I work on personal projects, like a tool that cleans
+        up and formats my code. I speak both English and French, and I plan to
+        continue my studies at university after college.
+      </p>
+    </div>
 
     <div class="part" id="contact">
-      <p>Here's my contact info</p>
+      <h2>Here's my contact info</h2>
       <div class="outside-links">
         <a href="https://github.com/NihalRahman7" target="_blank">
           Github
@@ -107,6 +125,12 @@ import "../style/global.css";
   #lang {
     display: flex;
     justify-content: center;
-    font-weight: bold;
+  }
+
+  #about {
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    line-height: 1.6;
   }
 </style>
